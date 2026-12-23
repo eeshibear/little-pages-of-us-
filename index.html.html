@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7edf3">
+  <title>Little Pages of Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#51434e; --muted:#927f8d; --pink:#e9cbd8; --lav:#ddd6ef; --paper:#fffaf7; --rose:#b77f98; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); font-family:"DM Sans",sans-serif; background:radial-gradient(circle at 12% 8%,#f6e3ec 0,transparent 28%),radial-gradient(circle at 88% 22%,#e9e4f6 0,transparent 30%),#f8f3f1; min-height:100vh; }
+    .wrap { width:min(900px,92%); margin:auto; padding:38px 0 70px; }
+    header { text-align:center; padding:28px 12px 24px; }
+    .eyebrow { color:var(--rose); text-transform:uppercase; letter-spacing:.22em; font-size:.72rem; }
+    h1 { font:600 clamp(2.7rem,8vw,5rem)/1.05 "Playfair Display",serif; margin:13px 0 8px; }
+    .subtitle { color:var(--muted); font-size:.98rem; }
+    .doodle { color:#c28da7; font-size:1.4rem; letter-spacing:.6rem; margin-top:17px; }
+    .paper { background:rgba(255,250,247,.94); border:1px solid #eadde2; border-radius:20px; box-shadow:0 16px 45px #70536a12; padding:clamp(22px,5vw,42px); margin:18px 0; position:relative; }
+    .paper:before { content:""; position:absolute; inset:10px; border:1px dashed #e7d6df; border-radius:13px; pointer-events:none; }
+    .paper > * { position:relative; }
+    h2 { font:500 1.8rem "Playfair Display",serif; margin:0 0 14px; }
+    p { line-height:1.8; }
+    .hand { font:600 1.55rem/1.5 "Caveat",cursive; color:#75596c; }
+    .center { text-align:center; }
+    .button { border:0; border-radius:999px; padding:12px 20px; background:#ead5e0; color:#654d5d; font:600 .95rem "DM Sans",sans-serif; cursor:pointer; transition:.2s; }
+    .button:hover { transform:translateY(-2px); background:#e3c4d4; }
+    .notes { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; }
+    .note { background:#f8edf2; border:1px solid #eddce4; padding:17px; border-radius:14px; text-align:left; color:var(--ink); cursor:pointer; min-height:112px; }
+    .note:nth-child(2n) { background:#f0edf8; border-color:#e2dcef; }
+    .note strong { display:block; font:600 1.35rem "Caveat",cursive; margin-bottom:5px; }
+    .note span { color:var(--muted); font-size:.86rem; }
+    .reveal { display:none; margin-top:12px; line-height:1.65; }
+    .note.open .reveal { display:block; }
+    .memory-line { border-left:2px solid #dfc4d2; padding:2px 0 2px 17px; margin:18px 0; }
+    .memory-line small { color:var(--rose); letter-spacing:.08em; text-transform:uppercase; }
+    footer { text-align:center; color:var(--muted); font-size:.85rem; padding:20px 10px; }
+    .heart { color:#c58aa5; }
+    @media(max-width:520px){ .wrap{padding-top:18px}.paper{border-radius:16px}.paper:before{inset:7px} }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">a tiny corner of the internet</div>
+      <h1>Little Pages of Us</h1>
+      <div class="subtitle">A little diary, made with lots of thought, for Ashu.</div>
+      <div class="doodle">✿ · ✧ · ♡ · ✧ · ✿</div><div class="subtitle" style="font-family:Caveat,cursive;font-size:1.25rem;margin-top:8px">psst... this little corner is yours</div>
+    </header>
+
+    <section class="paper center">
+      <p class="hand">Hey, Ashu.</p>
+      <h2>I made you a little place.</h2>
+      <p>Nothing grand or complicated. Just a few pages for the memories, the silly things, and the words I don't want you to forget.</p>
+      <button class="button" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your diary ♡</button>
+    </section>
+
+    <section class="paper" id="letter">
+      <h2>01. A letter for you</h2>
+      <p class="hand">Dear Ashu,</p>
+      <p>
+        I wanted to make you something that you could come back to whenever you felt like it.
+        I hope these little pages remind you that you matter, that the smallest things about you
+        are worth remembering, and that even an ordinary day can become a favourite memory as
+        long as it's with you.
+      </p>
+      <p>
+        I was working on this last night, so sorry thora late ho gaya. But really, Ashu,
+        I love you more than anything, and I'm really sorry for how I've been.
+        I remember my promise to work on fixing us before next year, and this is a small
+        stepping stone towards that.
+      </p>
+      <p>
+        I know a letter or a paragraph would've been enough, but in front of you, words
+        feel worthless sometimes. That's why I wanted to do something special.
+        Yes, Godfather helped a bit. I hope you like it, and that you keep coming back
+        to it whenever you miss me.
+      </p>
+      <p class="hand">I love you,<br>Eeshan ♡</p>
+      <p class="subtitle"><em>A little something made just for you.</em></p>
+    </section>
+
+    <section class="paper">
+    </section>
+
+    <section class="paper">
+      <h2>02. Little things I adore</h2>
+      <p>Tap a note. I hid a few words inside.</p>
+      <div class="notes">
+        <button class="note" onclick="this.classList.toggle('open')"><strong>The way you laugh</strong><span>tap to open</span><div class="reveal">It's the kind of little moment that can make a whole conversation better.</div></button>
+        <button class="note" onclick="this.classList.toggle('open')"><strong>Your determination</strong><span>tap to open</span><div class="reveal">I hope you never forget how capable you are. Keep going after the things you dream about.</div></button>
+        <button class="note" onclick="this.classList.toggle('open')"><strong>Your singing</strong><span>tap to open</span><div class="reveal">Your singing is amazing. I can’t forget it — it helped me so much last night. And thank you for being my personal Spotify whenever I wanted it. ♡</div></button>
+      </div>
+    </section>
+
+    <section class="paper">
+      <h2>03. A few pages from our story</h2>
+      <div class="memory-line"><small>21 January 2025</small><p><strong>A date worth keeping.</strong><br>Add a little note about what this day means to you.</p></div>
+      <div class="memory-line"><small>A favourite memory</small><p><strong>The Mars exhibition.</strong><br>Remember the Mars exhibition? It gave me a glimpse of the life we’ll live together — in Italy, Germany, or wherever life takes us. It doesn’t matter where, as long as it’s with you.</p></div>
+      <div class="memory-line"><small>An inside joke</small><p><strong>Remember: waterrr.</strong><br>Hehe. You’ll get it. ♡</p></div>
+    </section>
+
+    <section class="paper center">
+      <h2>04. For a day you miss me</h2>
+      <p class="hand">A small reminder, just for you.</p>
+      <p>Take a breath. Drink some water. Be kind to yourself today. You don't have to have everything figured out right now. I'm always rooting for you and all the lovely things you're working towards.</p>
+      <p class="hand">One page at a time. One day at a time. ♡</p>
+    </section>
+
+    <footer>✧ a little love note, tucked into the internet ✧<br>made with care, for Ashu <span class="heart">♥</span><br><span>— Eeshu</span></footer>
+  </main>
+</body>
+</html>
